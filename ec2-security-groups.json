@@ -1,0 +1,187 @@
+[
+    {
+        "GroupId": "sg-0866c63d84c5e5bf1",
+        "IpPermissionsEgress": [
+            {
+                "IpProtocol": "-1",
+                "UserIdGroupPairs": [],
+                "IpRanges": [
+                    {
+                        "Description": "Allows traffic outbound to anywhere on the internet",
+                        "CidrIp": "0.0.0.0/0"
+                    }
+                ],
+                "Ipv6Ranges": [],
+                "PrefixListIds": []
+            }
+        ],
+        "VpcId": "vpc-5605fd33",
+        "SecurityGroupArn": "arn:aws:ec2:us-west-2:415740581749:security-group/sg-0866c63d84c5e5bf1",
+        "OwnerId": "415740581749",
+        "GroupName": "Default VPC - ECS Test SG",
+        "Description": "Created for my Defaulat VPC to test out an ECS example cluster",
+        "IpPermissions": [
+            {
+                "IpProtocol": "tcp",
+                "FromPort": 80,
+                "ToPort": 80,
+                "UserIdGroupPairs": [],
+                "IpRanges": [
+                    {
+                        "Description": "Allows HTTP IPv4 inbound from anywhere on the internet as a short time test",
+                        "CidrIp": "0.0.0.0/0"
+                    }
+                ],
+                "Ipv6Ranges": [
+                    {
+                        "Description": "Allows HTTP IPv6 inbound from anywhere on the internet as a short time test",
+                        "CidrIpv6": "::/0"
+                    }
+                ],
+                "PrefixListIds": []
+            },
+            {
+                "IpProtocol": "tcp",
+                "FromPort": 22,
+                "ToPort": 22,
+                "UserIdGroupPairs": [],
+                "IpRanges": [
+                    {
+                        "Description": "Allows SSH in on port 22 from Faddah Computer at Home",
+                        "CidrIp": "73.180.11.149/32"
+                    }
+                ],
+                "Ipv6Ranges": [],
+                "PrefixListIds": []
+            },
+            {
+                "IpProtocol": "tcp",
+                "FromPort": 443,
+                "ToPort": 443,
+                "UserIdGroupPairs": [],
+                "IpRanges": [
+                    {
+                        "Description": "Allows HTTPS IPv4 inbound from anywhere on the internet as a short time test",
+                        "CidrIp": "0.0.0.0/0"
+                    }
+                ],
+                "Ipv6Ranges": [
+                    {
+                        "Description": "Allows HTTPS IPv6 inbound from anywhere on the internet as a short time test",
+                        "CidrIpv6": "::/0"
+                    }
+                ],
+                "PrefixListIds": []
+            }
+        ]
+    },
+    {
+        "GroupId": "sg-f1f47094",
+        "IpPermissionsEgress": [
+            {
+                "IpProtocol": "-1",
+                "UserIdGroupPairs": [],
+                "IpRanges": [
+                    {
+                        "CidrIp": "0.0.0.0/0"
+                    }
+                ],
+                "Ipv6Ranges": [],
+                "PrefixListIds": []
+            }
+        ],
+        "VpcId": "vpc-5605fd33",
+        "SecurityGroupArn": "arn:aws:ec2:us-west-2:415740581749:security-group/sg-f1f47094",
+        "OwnerId": "415740581749",
+        "GroupName": "default",
+        "Description": "default VPC security group",
+        "IpPermissions": [
+            {
+                "IpProtocol": "-1",
+                "UserIdGroupPairs": [
+                    {
+                        "UserId": "415740581749",
+                        "GroupId": "sg-f1f47094"
+                    }
+                ],
+                "IpRanges": [],
+                "Ipv6Ranges": [],
+                "PrefixListIds": []
+            }
+        ]
+    },
+    {
+        "GroupId": "sg-0d814247eccb78115",
+        "IpPermissionsEgress": [
+            {
+                "IpProtocol": "-1",
+                "UserIdGroupPairs": [],
+                "IpRanges": [
+                    {
+                        "CidrIp": "0.0.0.0/0"
+                    }
+                ],
+                "Ipv6Ranges": [],
+                "PrefixListIds": []
+            }
+        ],
+        "VpcId": "vpc-5605fd33",
+        "SecurityGroupArn": "arn:aws:ec2:us-west-2:415740581749:security-group/sg-0d814247eccb78115",
+        "OwnerId": "415740581749",
+        "GroupName": "launch-wizard-1",
+        "Description": "launch-wizard-1 created 2023-01-03T17:33:39.267Z",
+        "IpPermissions": [
+            {
+                "IpProtocol": "tcp",
+                "FromPort": 80,
+                "ToPort": 80,
+                "UserIdGroupPairs": [],
+                "IpRanges": [
+                    {
+                        "CidrIp": "0.0.0.0/0"
+                    }
+                ],
+                "Ipv6Ranges": [
+                    {
+                        "CidrIpv6": "::/0"
+                    }
+                ],
+                "PrefixListIds": []
+            },
+            {
+                "IpProtocol": "tcp",
+                "FromPort": 22,
+                "ToPort": 22,
+                "UserIdGroupPairs": [],
+                "IpRanges": [
+                    {
+                        "CidrIp": "0.0.0.0/0"
+                    }
+                ],
+                "Ipv6Ranges": [
+                    {
+                        "CidrIpv6": "::/0"
+                    }
+                ],
+                "PrefixListIds": []
+            },
+            {
+                "IpProtocol": "tcp",
+                "FromPort": 443,
+                "ToPort": 443,
+                "UserIdGroupPairs": [],
+                "IpRanges": [
+                    {
+                        "CidrIp": "0.0.0.0/0"
+                    }
+                ],
+                "Ipv6Ranges": [
+                    {
+                        "CidrIpv6": "::/0"
+                    }
+                ],
+                "PrefixListIds": []
+            }
+        ]
+    }
+]
